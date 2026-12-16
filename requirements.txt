@@ -1,7 +1,8 @@
 python-dotenv
 numpy
 pandas
-pymongo
 certifi
+pymongo>=4.7,<5
+
 
 -e .
